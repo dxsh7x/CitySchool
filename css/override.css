@@ -1,0 +1,122 @@
+/*!
+ |-----------------------------------------------------------------------------------------
+ |
+ |
+ | Override - Start
+ |
+ |
+ |-----------------------------------------------------------------------------------------
+*/
+ @import url('https://fonts.googleapis.com/css?family=Reenie+Beanie');
+
+ .sticky-note {
+
+    color:#333;
+    position:relative;
+    height:auto;
+    text-align:left;
+    margin:0 auto;
+    padding:50px 2vmin 20px 2vmin;
+    font-family: 'Reenie Beanie', cursive;
+    text-align:center;
+    box-shadow: 0 10px 10px 2px rgba(0,0,0,0.12);
+    width:100%;
+    z-index:1;
+    border:none;
+    border-bottom-right-radius: 50% 15%;
+    background: linear-gradient(165deg, transparent 40%, rgba(0,0,0,0.15) 80%, rgba(255,255,255,0.15) 90%,rgba(255,255,255,0.15) 100%);
+    background-color:#ffffa5; /* Place after background to set paper color */
+
+   /* Add a thin border gradient to give a lit 3d effect to paper */
+    border-top: 1px solid transparent;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(to bottom right, rgba(255,255,255,0.75) 30%, rgba(0,0,0,0.25) 60%, transparent 80%);
+    border-image-slice: 1;
+	 
+	 
+	 
+	 
+  &:before {
+    content: "";
+    position: absolute;
+    top:-20px ;
+    left: 30%;
+    width: 150px; /* Adjust the width of the tape */
+    height: 30px; /* Adjust the height of the tape */
+    background: linear-gradient(90deg, #fff 40%, #eee 50%, #fff 60%); /* Adding a subtle gradient for texture */
+    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Adding a subtle shadow */
+    transform: translateX(-20%) rotate(2deg);
+    z-index: 2;
+	  opacity:.6
+}
+	 
+    }
+.sticky-note h1,
+.sticky-note h2,
+.sticky-note h3,
+.sticky-note h4,
+.sticky-note h5,
+.sticky-note h6{font-family: 'Reenie Beanie', cursive;line-height: 1;}
+  
+
+
+
+   
+
+
+ .pageBannerWrap .sticky-note {
+    position:relative;
+    height:auto;
+    text-align:left;
+    padding:50px 2vmin 50px 2vmin;
+    font-family: 'Reenie Beanie', cursive;
+    text-align:center;
+    box-shadow:0 10px 10px 2px rgba(0,0,0,0.3);
+    width:300px;
+    z-index:1;
+    border:none;
+    border-bottom-right-radius: 50% 15%;
+    background: linear-gradient(165deg, transparent 40%, rgba(0,0,0,0.15) 80%, rgba(255,255,255,0.15) 90%,rgba(255,255,255,0.15) 100%);
+    background-color:#ffffa5; /* Place after background to set paper color */
+
+   /* Add a thin border gradient to give a lit 3d effect to paper */
+    border-top: 1px solid transparent;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(to bottom right, rgba(255,255,255,0.75) 30%, rgba(0,0,0,0.25) 60%, transparent 80%);
+    border-image-slice: 1;
+    margin: 0;
+    transform: rotate(-4deg);
+	 
+	 
+  &:before {
+    content: "";
+    position: absolute;
+    top:-20px ;
+    left: 30%;
+    width: 150px; /* Adjust the width of the tape */
+    height: 30px; /* Adjust the height of the tape */
+    background: linear-gradient(90deg, #fff 40%, #eee 50%, #fff 60%); /* Adding a subtle gradient for texture */
+    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Adding a subtle shadow */
+    transform: translateX(-20%) rotate(2deg);
+    z-index: 2;
+	  opacity:.6
+}
+    }
+
+   
+
+/*
+ |-----------------------------------------------------------------------------------------
+ |
+ |
+ | Override - End
+ |
+ |
+ |-----------------------------------------------------------------------------------------
+*/

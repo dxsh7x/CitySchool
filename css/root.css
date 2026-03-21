@@ -1,0 +1,61 @@
+
+/* 
+
+font-family: 'Annie Use Your Telescope', cursive;
+font-family: 'Open Sans', sans-serif;
+font-family: "halyard-text", sans-serif;
+
+*/
+
+
+h1, h2, h3, h4, h5 {  font-family: "halyard-text", sans-serif;}
+div, ul, li, ol, p, h6 {  font-family: 'Open Sans', sans-serif;}
+body {  font-family: 'Open Sans', sans-serif;  position: relative; }
+.trans {  -webkit-transition: all 0.3s ease;  -moz-transition: all 0.3s ease;  -o-transition: all 0.3s ease; }
+
+
+
+/*!
+ |-----------------------------------------------------------------------------------------------------------
+ |
+ |
+ |
+ | Root Variables
+ |
+ |
+ |
+ |-----------------------------------------------------------------------------------------------------------
+*/ :root {
+  /*   |-----------------------------------------------------------   |   | Colors   |   |-----------------------------------------------------------  */
+  --color-gray-1: #DADBE0;
+  --color-gray-2: #DADBE0;
+  --color-gray-3: #DADBE0;
+  --color-gray-4: #DADBE0;
+  --color-gray-5: #9598A6;
+  --color-gray-6: #9598A6;
+  --color-gray-7: #757782;
+  --color-gray-8: #757782;
+  --color-gray-9: #34353A;
+  --color-gray-10: #34353A;
+  --color-white: #ffffff;
+  --color-light: #e9ecef;
+  --color-dark: #181818;
+  --color-black: #000000;
+  --color-primary-lightest: #fae4d2;
+  --color-primary-lighter: #fcc292;
+  --color-primary-light: #f89d52;
+  --color-primary: #f5780f;
+  --color-primary-dark: #757782;
+  --color-primary-darker: #757782;
+  --color-primary-darkest: #757782;
+  --color-secondary-lightest: #faa3b8;
+  --color-secondary-lighter: #f76c8d;
+  --color-secondary-light: #f43462;
+  --color-secondary: #757782;
+  --color-secondary-dark: #e10c40;
+  --color-secondary-darker: #a90930;
+  --color-secondary-darkest: #710620;
+  --color-vibrant: #F76033;
+  --color-red: #dc3545;
+  --color-other: #DADBE0;
+}
